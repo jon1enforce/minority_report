@@ -17,7 +17,7 @@ Der Kern des Designs ist die **Kürzung statt Rundung**. Sie erzeugt eine Binnin
 Bzw. mit 10^⁻34 -> untere Schranke, nicht-deterministisch, weil mindestens 17 der 18 Kanäle übereinstimmen müssen, nach unserem Modell.
 
 Zum Vergleich:
-10^-34 ist ungefähr so wahrscheinlich wie "ein und die selbe Person 4-mal direkt-hintereinander den Jackpot bei Lotto 6aus49 zu knacken".
+10^-34 ist ungefähr so wahrscheinlich wie "ein und der selbe Spieler 4-mal direkt-hintereinander den Jackpot bei Lotto 6aus49 zu knacken".
 Es passiert rechnerisch alle 368 Trilliarden Jahre, wenn 10 Millionen Spieler ständig mitspielen.
 
 Die Stellgröße ist n, und muss je nach p - angepasst werden. z.b. für p<0.98 empfehle ich n>18.
