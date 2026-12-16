@@ -22,7 +22,7 @@ Es passiert rechnerisch alle 368 Trilliarden Jahre, wenn 10 Millionen Spieler st
 
 Die Stellgröße ist n, und muss je nach p - angepasst werden. z.b. für p<0.95 empfehle ich n>18.
 Für p=0.99 ist n=18 mehr als ausreichend - um den Determinismus zu garantieren, nach heutigen Maßstäben.
-Unterhalb von p=0.95 verlässt der Fehler den rein theoretischen Bereich und tritt innerhalb realistischer Zeiträume auf, -> keine Garantie mehr für Determinismus, n muss größer gewählt werden.
+Unterhalb von p=0.95 verlässt der Fehler den rein theoretischen Bereich und tritt innerhalb realistischer Zeiträume auf, -> keine Garantie mehr für Determinismus, n muss größer gewählt werden. Mit p=0.95, bei 3 Milliarden Vergleiche(n=18) pro Sekunde tritt der Fehler in 8.073 Jahren Jahre einmal auf.
 
 Die verbleibenden Grenzen: kein `<`/`>`, keine Rangfolge, keine Kanal-Zuordnung.
 
